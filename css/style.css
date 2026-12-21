@@ -7270,7 +7270,7 @@ a.text-dark:hover, a.text-dark:focus {
 
 body {
   font-family: "Overpass", Arial, sans-serif;
-  background: #fff;
+  background: #062443;
   font-size: 16px;
   line-height: 1.8;
   font-weight: 300;
@@ -7396,7 +7396,7 @@ h1, h2, h3, h4, h5,
     left: 0;
     top: 0;
     margin-top: -130px;
-    background: #fff !important;
+    background: #062443 !important;
     -webkit-box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
     box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1); }
     .ftco-navbar-light.scrolled .nav-item.active > a {
@@ -7613,6 +7613,9 @@ h1, h2, h3, h4, h5,
 
 .bg-primary {
   background: #f86f2d; }
+
+.bg-blue {
+  background: #062443; }
 
 .btn {
   cursor: pointer;
