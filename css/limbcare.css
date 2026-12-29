@@ -1,0 +1,134 @@
+
+/* Limbcare action cards */
+
+.lc-action-section {
+    background: #f3f7fa;
+    padding: 65px 0;
+}
+
+.lc-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.lc-action-card {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+    border-top: 4px solid transparent;
+}
+
+.lc-action-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.11);
+}
+
+.lc-action-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.lc-action-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #263746;
+    margin-bottom: 12px;
+}
+
+.lc-action-card p {
+    color: #687783;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.lc-action-btn {
+    display: inline-block;
+    padding: 11px 20px;
+    border-radius: 6px;
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: opacity 0.2s ease;
+}
+
+.lc-action-btn:hover {
+    opacity: 0.85;
+}
+
+.lc-action-btn span {
+    margin-left: 8px;
+}
+
+/* Individual card colours */
+
+.lc-shop {
+    border-top-color: #1683b5;
+}
+
+.lc-shop .lc-action-icon {
+    background: #e6f3fa;
+    color: #1683b5;
+}
+
+.lc-shop .lc-action-btn {
+    background: #1683b5;
+}
+
+.lc-donate {
+    border-top-color: #d45b68;
+}
+
+.lc-donate .lc-action-icon {
+    background: #fcebed;
+    color: #d45b68;
+}
+
+.lc-donate .lc-action-btn {
+    background: #d45b68;
+}
+
+.lc-volunteer {
+    border-top-color: #38865b;
+}
+
+.lc-volunteer .lc-action-icon {
+    background: #e8f3ed;
+    color: #38865b;
+}
+
+.lc-volunteer .lc-action-btn {
+    background: #38865b;
+}
+
+/* Responsive layout */
+
+@media (max-width: 767px) {
+    .lc-action-section {
+        padding: 40px 15px;
+    }
+
+    .lc-action-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .lc-action-card {
+        padding: 28px 25px;
+    }
+}
