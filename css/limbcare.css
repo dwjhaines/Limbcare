@@ -2,8 +2,8 @@
 /* Limbcare action cards */
 
 .lc-action-section {
-    background: #f3f7fa;
-    padding: 65px 0;
+    background: #062443;
+    padding: 15px 0;
 }
 
 .lc-action-grid {
@@ -13,7 +13,7 @@
 }
 
 .lc-action-card {
-    background: #ffffff;
+    background: #00a1dc;
     padding: 35px 30px;
     border-radius: 12px;
     box-shadow: 0 4px 18px rgba(0,0,0,0.06);
@@ -44,12 +44,12 @@
 .lc-action-card h3 {
     font-size: 22px;
     font-weight: 700;
-    color: #263746;
+    color: #000000;
     margin-bottom: 12px;
 }
 
 .lc-action-card p {
-    color: #687783;
+    color: #000000;
     font-size: 15px;
     line-height: 1.7;
     margin-bottom: 25px;
